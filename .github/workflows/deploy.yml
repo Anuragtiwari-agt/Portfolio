@@ -1,0 +1,45 @@
+name: Deploy to Vercel
+
+# Triggers a Vercel Deploy Hook on every push to the production branch.
+# Setup:
+#   1. Vercel → Project → Settings → Git → Deploy Hooks → Create Hook (branch: main)
+#   2. Copy the URL it gives you.
+#   3. GitHub → Repo → Settings → Secrets and variables → Actions → New repository secret
+#      Name:  VERCEL_DEPLOY_HOOK
+#      Value: the URL from step 2
+#
+# If you want a different secret name, change the single line below:
+#     HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch: {} # lets you run it manually from the Actions tab
+
+concurrency:
+  group: vercel-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  trigger:
+    name: Trigger Vercel deploy hook
+    runs-on: ubuntu-latest
+    steps:
+      - name: POST to the deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error title=Missing secret::Set the VERCEL_DEPLOY_HOOK repository secret (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+
+          # The hook URL is a secret — never echo it.
+          code=$(curl -sS -o /tmp/response.txt -w "%{http_code}" -X POST "$HOOK")
+          echo "Vercel responded with HTTP $code"
+          cat /tmp/response.txt 2>/dev/null || true
+
+          case "$code" in
+            2*) echo "Deployment triggered." ;;
+            *)  echo "::error title=Deploy hook failed::Vercel returned HTTP $code"; exit 1 ;;
+          esac
