@@ -28,7 +28,7 @@ export default function Finale() {
   return (
     <section className="finale" id="contact">
       <div className="fin-glow" />
-      <p className="eyebrow center">CONTACT</p>
+      <p className="eyebrow center">CHAPTER VIII · CONTACT</p>
       <motion.h2 className="fin-title" initial="h" whileInView="s" viewport={{ once: true, amount: 0.3 }}>
         {['LET’S WORK', 'TOGETHER'].map((l, i) => (
           <span key={l} className={`fl ${i ? 'outline' : ''}`}>

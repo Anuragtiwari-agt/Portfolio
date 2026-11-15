@@ -11,7 +11,8 @@ export const CHAPTERS = [
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'honors', label: 'Awards' },
-  { id: 'journey', label: 'Experience' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'education', label: 'Education' },
   { id: 'contact', label: 'Contact' },
 ];
 

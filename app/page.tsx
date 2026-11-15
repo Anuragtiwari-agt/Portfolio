@@ -8,7 +8,8 @@ import About, { Flight } from '@/components/sections/About';
 import Arsenal from '@/components/sections/Arsenal';
 import Missions from '@/components/sections/Missions';
 import Honors from '@/components/sections/Honors';
-import Journey from '@/components/sections/Journey';
+import Experience from '@/components/sections/Experience';
+import Education from '@/components/sections/Education';
 import Finale from '@/components/sections/Finale';
 import Intro from '@/components/ui/Intro';
 import TopNav from '@/components/ui/TopNav';
@@ -53,7 +54,8 @@ export default function Home() {
           <Arsenal />
           <Missions />
           <Honors />
-          <Journey />
+          <Experience />
+          <Education />
           <Finale />
         </div>
       </main>

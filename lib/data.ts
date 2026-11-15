@@ -103,34 +103,68 @@ export const CERTS = [
   { by: 'TryHackMe', title: 'Top 1%', hue: 140 },
 ];
 
-export const SEASONS = [
+export const EXPERIENCE_SEASONS = [
   {
-    label: 'Season 1',
-    name: 'Education',
-    years: '2021 – 2024',
-    episodes: [{ title: 'Bachelor of Computer Applications', where: 'Birla Institute of Technology, Mesra, Ranchi', note: 'CGPA 8.63', still: '/photos/j1.webp' }],
-  },
-  {
-    label: 'Season 2',
-    name: 'Postgraduate Study',
-    years: '2024 – 2026',
-    episodes: [{ title: 'Master of Computer Applications', where: 'Birla Institute of Technology, Mesra, Ranchi', note: 'CGPA 7.495', still: '/photos/j2.webp' }],
-  },
-  {
-    label: 'Season 3',
+    label: 'Arc 01',
     name: 'Cyber Security Internship',
     years: '2025',
     episodes: [
-      { title: 'Cyber Security Intern', where: 'NullClass · Remote · Jun – Aug 2025', note: 'Vulnerability assessments with CIS-CAT, penetration testing with Nmap, Burp Suite, Wireshark and Scapy; log analysis, malware triage and incident documentation.', still: '/photos/j3.webp' },
+      {
+        title: 'Cyber Security Intern',
+        where: 'NullClass · Remote · Jun – Aug 2025',
+        note: 'Vulnerability assessments with CIS-CAT, penetration testing with Nmap, Burp Suite, Wireshark and Scapy; log analysis, malware triage and incident documentation.',
+        still: '/photos/j3.webp',
+      },
     ],
   },
   {
-    label: 'Season 4',
+    label: 'Arc 02',
     name: 'Software Engineering',
     years: '2025 – Present',
     episodes: [
-      { title: 'Software Engineer Intern', where: 'Adrosonic · Pune · Dec 2025 – Jun 2026', note: 'Built responsive enterprise applications, implemented workflows, integrated REST APIs and debugged security issues through log review and root cause analysis.', still: '/photos/j4.webp' },
-      { title: 'Software Engineer Trainee', where: 'Adrosonic · Pune · Jun 2026 – Present', note: 'Developing enterprise web applications on OutSystems with Secure SDLC, REST API integrations, authentication, authorization and vulnerability remediation.', still: '/photos/j6.webp' },
+      {
+        title: 'Software Engineer Intern',
+        where: 'Adrosonic · Pune · Dec 2025 – Jun 2026',
+        note: 'Built responsive enterprise applications, implemented workflows, integrated REST APIs and debugged security issues through log review and root cause analysis.',
+        still: '/photos/j4.webp',
+      },
+      {
+        title: 'Software Engineer Trainee',
+        where: 'Adrosonic · Pune · Jun 2026 – Present',
+        note: 'Developing enterprise web applications on OutSystems with Secure SDLC, REST API integrations, authentication, authorization and vulnerability remediation.',
+        still: '/photos/j6.webp',
+      },
     ],
   },
 ];
+
+export const EDUCATION_SEASONS = [
+  {
+    label: 'Phase 01',
+    name: 'Undergraduate Study',
+    years: '2021 – 2024',
+    episodes: [
+      {
+        title: 'Bachelor of Computer Applications',
+        where: 'Birla Institute of Technology, Mesra, Ranchi',
+        note: 'Graduated with CGPA 8.63. Rigorous grounding in computer science, software engineering, algorithms and network fundamentals.',
+        still: '/photos/j1.webp',
+      },
+    ],
+  },
+  {
+    label: 'Phase 02',
+    name: 'Postgraduate Study',
+    years: '2024 – 2026',
+    episodes: [
+      {
+        title: 'Master of Computer Applications',
+        where: 'Birla Institute of Technology, Mesra, Ranchi',
+        note: 'CGPA 7.495. Advanced coursework in cyber security, secure software development, distributed systems, and enterprise cloud architectures.',
+        still: '/photos/j2.webp',
+      },
+    ],
+  },
+];
+
+export const SEASONS = [...EDUCATION_SEASONS, ...EXPERIENCE_SEASONS];
