@@ -141,27 +141,53 @@ export const EXPERIENCE_SEASONS = [
 export const EDUCATION_SEASONS = [
   {
     label: 'Phase 01',
-    name: 'Undergraduate Study',
-    years: '2021 – 2024',
+    name: 'Postgraduate Study',
+    years: '2024 – 2026',
     episodes: [
       {
-        title: 'Bachelor of Computer Applications',
+        title: 'Master of Computer Applications (MCA)',
         where: 'Birla Institute of Technology, Mesra, Ranchi',
-        note: 'Graduated with CGPA 8.63. Rigorous grounding in computer science, software engineering, algorithms and network fundamentals.',
-        still: '/photos/j1.webp',
+        note: 'CGPA 7.495 · Advanced coursework in cyber security, secure software development, distributed systems, and enterprise cloud architectures.',
+        still: '/photos/j2.webp',
       },
     ],
   },
   {
     label: 'Phase 02',
-    name: 'Postgraduate Study',
-    years: '2024 – 2026',
+    name: 'Undergraduate Study',
+    years: '2021 – 2024',
     episodes: [
       {
-        title: 'Master of Computer Applications',
+        title: 'Bachelor of Computer Applications (BCA)',
         where: 'Birla Institute of Technology, Mesra, Ranchi',
-        note: 'CGPA 7.495. Advanced coursework in cyber security, secure software development, distributed systems, and enterprise cloud architectures.',
-        still: '/photos/j2.webp',
+        note: 'Graduated with CGPA 8.63 · Comprehensive grounding in computer science, software engineering, algorithms, database systems, and network fundamentals.',
+        still: '/photos/j1.webp',
+      },
+    ],
+  },
+  {
+    label: 'Phase 03',
+    name: 'Intermediate (12th)',
+    years: '2020 – 2021',
+    episodes: [
+      {
+        title: 'Higher Secondary / Intermediate (12th)',
+        where: 'Government Inter College, Daltonganj, Palamu',
+        note: 'Senior Secondary education with focus on Science & Mathematics, developing core problem-solving, quantitative analysis, and scientific foundations.',
+        still: '/photos/j5.webp',
+      },
+    ],
+  },
+  {
+    label: 'Phase 04',
+    name: 'Matriculation (10th)',
+    years: '2018 – 2019',
+    episodes: [
+      {
+        title: 'Secondary School / Matriculation (10th)',
+        where: 'Heritage International School, Chianki, Daltonganj',
+        note: 'Completed matriculation with 84% · Built foundational academic excellence across core disciplines, mathematics, computer fundamentals, and science.',
+        still: '/photos/j1.webp',
       },
     ],
   },
