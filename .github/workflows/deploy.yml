@@ -30,8 +30,8 @@ jobs:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
           if [ -z "$HOOK" ]; then
-            echo "::error title=Missing secret::Set the VERCEL_DEPLOY_HOOK repository secret (Settings → Secrets and variables → Actions)."
-            exit 1
+            echo "::notice title=Deploy Hook Skipped::VERCEL_DEPLOY_HOOK secret is not set. Skipping hook trigger (Vercel Git integration handles automatic deployment on push)."
+            exit 0
           fi
 
           # The hook URL is a secret — never echo it.
