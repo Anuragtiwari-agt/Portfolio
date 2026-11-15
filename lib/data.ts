@@ -106,6 +106,32 @@ export const CERTS = [
 export const EXPERIENCE_SEASONS = [
   {
     label: 'Arc 01',
+    name: 'Software Engineering',
+    years: '2026 – Present',
+    episodes: [
+      {
+        title: 'Software Engineer Trainee',
+        where: 'Adrosonic · Pune · Jun 2026 – Present',
+        note: 'Developing enterprise web applications on OutSystems with Secure SDLC, REST API integrations, authentication, authorization and vulnerability remediation.',
+        still: '/photos/j6.webp',
+      },
+    ],
+  },
+  {
+    label: 'Arc 02',
+    name: 'Software Engineering Internship',
+    years: '2025 – 2026',
+    episodes: [
+      {
+        title: 'Software Engineer Intern',
+        where: 'Adrosonic · Pune · Dec 2025 – Jun 2026',
+        note: 'Built responsive enterprise applications, implemented workflows, integrated REST APIs and debugged security issues through log review and root cause analysis.',
+        still: '/photos/j4.webp',
+      },
+    ],
+  },
+  {
+    label: 'Arc 03',
     name: 'Cyber Security Internship',
     years: '2025',
     episodes: [
@@ -114,25 +140,6 @@ export const EXPERIENCE_SEASONS = [
         where: 'NullClass · Remote · Jun – Aug 2025',
         note: 'Vulnerability assessments with CIS-CAT, penetration testing with Nmap, Burp Suite, Wireshark and Scapy; log analysis, malware triage and incident documentation.',
         still: '/photos/j3.webp',
-      },
-    ],
-  },
-  {
-    label: 'Arc 02',
-    name: 'Software Engineering',
-    years: '2025 – Present',
-    episodes: [
-      {
-        title: 'Software Engineer Intern',
-        where: 'Adrosonic · Pune · Dec 2025 – Jun 2026',
-        note: 'Built responsive enterprise applications, implemented workflows, integrated REST APIs and debugged security issues through log review and root cause analysis.',
-        still: '/photos/j4.webp',
-      },
-      {
-        title: 'Software Engineer Trainee',
-        where: 'Adrosonic · Pune · Jun 2026 – Present',
-        note: 'Developing enterprise web applications on OutSystems with Secure SDLC, REST API integrations, authentication, authorization and vulnerability remediation.',
-        still: '/photos/j6.webp',
       },
     ],
   },
