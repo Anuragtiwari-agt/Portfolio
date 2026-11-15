@@ -1,5 +1,5 @@
 """
-Image pipeline for the Unmasked portfolio.
+Image pipeline for the Anurag Tiwari portfolio.
 
 Reads the professional portraits in public/photos/ and writes:
   - stage-hero.webp / stage-about.webp : background-removed, graded portrait cutouts

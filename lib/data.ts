@@ -4,7 +4,7 @@ export const PROFILE = {
   first: 'ANURAG',
   last: 'TIWARI',
   title: 'ANURAG',
-  subtitle: 'UNMASKED',
+  subtitle: 'TIWARI',
   role: 'Software Engineer · Cyber Security',
   summary:
     'Software Engineer with practical experience in Cyber Security, SOC, secure software development, incident response, vulnerability assessment and penetration testing. Builds secure applications with OutSystems and REST APIs.',
@@ -21,7 +21,7 @@ export const VIEWERS: { id: ProfileId; name: string; color: string; icon: 'eye' 
   { id: 'recruiter', name: 'Recruiter', color: '#e50914', icon: 'eye', line: 'Hiring a secure-minded software engineer? You picked the right show.' },
   { id: 'developer', name: 'Developer', color: '#2f6fed', icon: 'kunai', line: 'Fellow developer — secure SDLC, REST APIs and OutSystems, all in one place.' },
   { id: 'hackathon', name: 'Security Team', color: '#f5b301', icon: 'shuriken', line: 'Need an analyst who reads logs for fun? TryHackMe Top 1%.' },
-  { id: 'browsing', name: 'Just Browsing', color: '#1db954', icon: 'leaf', line: 'Grab some popcorn. The mask comes off in a few scrolls.' },
+  { id: 'browsing', name: 'Just Browsing', color: '#1db954', icon: 'leaf', line: 'Grab some popcorn. Scroll down to explore the journey.' },
 ];
 
 // Captions shown while the hero image responds to scroll.

@@ -9,11 +9,11 @@ import '@fontsource/jetbrains-mono/400.css';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Anurag Tiwari · Unmasked · Software Engineer & Cyber Security',
-  description: "Everyone wanted to know what's under the mask. Scroll to play the episode.",
+  title: 'Anurag Tiwari · Software Engineer & Cyber Security',
+  description: 'Portfolio of Anurag Tiwari — Software Engineer and Cyber Security Specialist.',
   openGraph: {
-    title: 'Anurag Tiwari · Unmasked',
-    description: "What's under the mask? Scroll to play.",
+    title: 'Anurag Tiwari · Portfolio',
+    description: 'Software Engineer and Cyber Security Specialist.',
     images: ['/photos/og.jpg'],
   },
 };
