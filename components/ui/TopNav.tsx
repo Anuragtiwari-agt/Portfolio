@@ -42,10 +42,7 @@ export default function TopNav({ show }: { show: boolean }) {
       <div className="nav-progress" ref={bar} />
       <button className="nav-mark" onClick={() => scrollToId('billboard')} aria-label="Back to top">
         <img src="/logo@2x.png" alt="Anurag Tiwari" className="nm-logo" />
-        <span className="nm-txt">
-          {PROFILE.realName}
-          <small>{PROFILE.role}</small>
-        </span>
+        <span className="nm-txt">{PROFILE.realName}</span>
       </button>
       <nav className="nav-chapters">
         {CHAPTERS.map((c, i) => (
