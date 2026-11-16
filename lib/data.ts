@@ -11,8 +11,8 @@ export const PROFILE = {
   email: 'tiwarianurag48048@gmail.com',
   phone: '+91 9798405761',
   location: 'Garhwa, Jharkhand, India',
-  github: '',
-  linkedin: '',
+  github: 'https://github.com/anuragtiwari48048-cmd',
+  linkedin: 'https://www.linkedin.com/in/anurag-tiwari-99064324b',
   resume: '/resume.pdf',
 };
 

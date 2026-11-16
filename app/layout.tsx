@@ -11,6 +11,11 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Anurag Tiwari · Software Engineer & Cyber Security',
   description: 'Portfolio of Anurag Tiwari — Software Engineer and Cyber Security Specialist.',
+  icons: {
+    icon: '/logo.png',
+    shortcut: '/logo.png',
+    apple: '/logo@2x.png',
+  },
   openGraph: {
     title: 'Anurag Tiwari · Portfolio',
     description: 'Software Engineer and Cyber Security Specialist.',
