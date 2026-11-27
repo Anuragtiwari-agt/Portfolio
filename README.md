@@ -1,48 +1,65 @@
-# ⚡ Anurag Tiwari Portfolio
+<p align="center">
+  <img src="public/banner.svg" alt="Anurag Tiwari Portfolio Banner" width="100%" />
+</p>
 
-[![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Three.js](https://img.shields.io/badge/Three.js-0.169-black?style=for-the-badge&logo=three.js)](https://threejs.org/)
-[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.11-FF0055?style=for-the-badge&logo=framer)](https://www.framer.com/motion/)
-[![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel)](https://vercel.com/)
+<p align="center">
+  <a href="https://github.com/Anuragtiwari-agt">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1200&color=E50914&center=true&vCenter=true&width=650&lines=Software+Engineer+%C2%B7+Cyber+Security+Specialist;TryHackMe+Global+Top+1%25+%C2%B7+CAP+%26+CNSP+Certified;OutSystems+%C2%B7+Enterprise+Workflows+%C2%B7+Secure+SDLC;Next.js+14+%C2%B7+Three.js+%C2%B7+Canvas+2D+Cinematic+Staging" alt="Typing SVG" />
+  </a>
+</p>
 
-> **A cinematic, scroll-driven poster site and interactive developer portfolio.**  
-> Blending an intense black-and-red manga aesthetic with smooth physics, an HTML5 Canvas character stage, interactive 3D skill drums, and horizontal timeline tracks.
+<p align="center">
+  <a href="https://github.com/Anuragtiwari-agt/Portfolio"><img src="https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" /></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-18.3-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5.6-black?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
+  <a href="https://threejs.org/"><img src="https://img.shields.io/badge/Three.js-WebGL-black?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" /></a>
+  <a href="https://www.framer.com/motion/"><img src="https://img.shields.io/badge/Framer_Motion-11-black?style=for-the-badge&logo=framer&logoColor=FF0055" alt="Framer Motion" /></a>
+  <a href="https://github.com/Anuragtiwari-agt/Portfolio"><img src="https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /></a>
+</p>
 
----
+<img src="public/divider.svg" width="100%" />
 
-## 🎬 Project Highlights
+## 🎬 Live Walkthrough Preview
 
-- **Cinematic Letterbox Open**: Energy charge line and letterbox split reveal with dynamic frame preloading.
-- **Fixed 2D/WebGL Character Stage**: Custom Canvas 2D engine featuring Ken Burns camera push-in, cursor parallax, and shockwave landing effects that stay pinned while text floats.
-- **Dynamic Audience Switcher**: Tailored hero content for **Recruiters**, **Developers**, **Security Teams**, and **Casual Browsers**.
-- **3D Skill Drum**: Interactive cylindrical carousel built with Three.js / React Three Fiber for categorized technical proficiencies.
-- **Stacking Mission Cards**: Project showcase highlighting network security reconnaissance and computer vision systems.
-- **Spinning Seal Honors**: Dynamic SVG circular awards for TryHackMe (Top 1%) and industry certifications (CAP, CNSP).
-- **Dedicated Horizontal Timelines**:
-  - **Chapter VI · Experience**: Pinned horizontal timeline with dynamic laser blade line tracking professional roles (Adrosonic, NullClass) in reverse chronological order.
-  - **Chapter VII · Education**: Matching horizontal timeline showcasing academic degrees and milestones (MCA, BCA, 12th, 10th).
-- **Edge-to-Edge Cyber Aesthetic**: Hidden native scrollbars across all modern browsers paired with Lenis smooth momentum scrolling.
-- **Single-Line Finale**: High-impact "LET'S WORK TOGETHER" contact terminal with instant mail dispatch.
+<p align="center">
+  <img src="public/demo.gif" alt="Portfolio Live Preview" width="100%" style="border-radius: 10px; border: 1px solid rgba(229, 9, 20, 0.4); box-shadow: 0 0 25px rgba(229, 9, 20, 0.2);" />
+</p>
 
----
+> **A high-production, anime/manga-inspired developer portfolio and interactive poster site.**  
+> Built with Next.js 14, Framer Motion, Lenis smooth physics, and a hardware-accelerated Canvas 2D / Three.js character staging engine.
 
-## 🛠️ Tech Stack & Architecture
+<img src="public/divider.svg" width="100%" />
 
-| Category | Technologies | Description |
+## ⚡ Key Highlights & Features
+
+- 🎭 **Fixed 2D/WebGL Character Stage**: Custom Canvas 2D engine featuring Ken Burns camera push-in, cursor parallax, and shockwave landing effects that stay pinned while text floats.
+- 🎯 **Targeted Persona Switcher**: Tailored hero content for **Recruiters**, **Developers**, **Security Teams**, and **Casual Browsers**.
+- 🥁 **3D Interactive Arsenal Drum**: Cylindrical skill scene built with Three.js / React Three Fiber for categorized technical proficiencies.
+- 🗂️ **Stacking Mission Cards**: Project showcase highlighting network security reconnaissance and computer vision systems.
+- 🏅 **Spinning Seal Honors**: Dynamic SVG circular awards for TryHackMe (Global Top 1%) and certifications (CAP, CNSP).
+- 📜 **Dedicated Pinned Timelines**:
+  - **Chapter VI · Experience**: Horizontal timeline tracking career missions and roles with present position first (Adrosonic, NullClass).
+  - **Chapter VII · Education**: Matching horizontal timeline tracking academic degrees and schooling in reverse chronological order (MCA, BCA, 12th, 10th).
+- 🌌 **Zero-Distraction Edge-to-Edge Theme**: Custom hidden scrollbars across all modern browsers paired with Lenis momentum scroll.
+- 🤝 **Single-Line Finale**: High-impact "LET'S WORK TOGETHER" contact terminal with direct mail dispatch.
+
+<img src="public/divider.svg" width="100%" />
+
+## 🛠️ Architecture & Tech Stack
+
+| Layer | Technologies | Role in Application |
 | :--- | :--- | :--- |
-| **Framework** | Next.js 14.2 (App Router), React 18 | High-performance React framework with server-side optimizations |
+| **Framework** | Next.js 14.2 (App Router), React 18 | SSR/SSG orchestration, layout routing, metadata |
 | **Language** | TypeScript 5.6 | Strict end-to-end typing across components, models, and data stores |
-| **Motion & Scroll** | Lenis 1.1, Framer Motion 11 | Silky smooth momentum scroll and spring-based kinetic transitions |
-| **Graphics & 3D** | HTML5 Canvas 2D, Three.js, R3F | Hardware-accelerated canvas staging, parallax, and 3D skill scene |
-| **Styling** | Vanilla CSS, CSS Variables | Cyberpunk/manga palette (Netflix red `#e50914`, deep black `#000`) |
-| **Typography** | `@fontsource/*` (Bebas Neue, JetBrains Mono, Inter) | High-contrast editorial poster headlines and crisp mono code badges |
+| **Animation & Physics** | Framer Motion 11, Lenis 1.1 | Spring physics, letterbox reveal, smooth momentum scroll |
+| **Graphics & 3D** | HTML5 Canvas 2D, Three.js, R3F | Hardware-accelerated character staging and 3D skill drum |
+| **Styling** | Vanilla CSS, CSS Variables | Cyberpunk/manga palette (Crimson `#e50914`, deep black `#000`) |
+| **Typography** | `@fontsource/*` (Bebas Neue, JetBrains Mono, Inter) | High-contrast editorial poster headlines and crisp mono badges |
 | **Image Pipeline** | Python 3, OpenCV (GrabCut), Pillow | Automated background removal and transparent WebP cutout generator |
 
----
+<img src="public/divider.svg" width="100%" />
 
-## 📂 Repository Structure
+## 📂 Project Structure
 
 ```
 anime-portfolio/
@@ -69,7 +86,7 @@ anime-portfolio/
 │   └── ui/
 │       ├── Intro.tsx           # Cinematic letterbox charging animation
 │       ├── Cursor.tsx          # Custom anime reticle/crosshair mouse pointer
-│       ├── TopNav.tsx          # Sticky navigation with chapter indicators & scroll progress
+│       ├── TopNav.tsx          # Sticky navigation with chapter indicators & social buttons
 │       └── SmoothScroll.tsx    # Lenis smooth-scroll binding
 ├── lib/
 │   ├── data.ts                 # Single source of truth for all content and copy
@@ -77,25 +94,21 @@ anime-portfolio/
 │   ├── store.ts                # Mutable render-loop store (bypasses React re-renders)
 │   └── useScroll.ts            # Pinned & in-view scroll measurement hooks
 ├── public/
+│   ├── banner.svg              # Animated cyberpunk header banner
+│   ├── divider.svg             # Animated laser pulse divider
+│   ├── demo.gif                # Animated live portfolio walkthrough
+│   ├── logo@2x.png             # White & red stylized brand logo
 │   ├── photos/                 # Graded cutouts, project cards, and journey stills
-│   ├── fonts/                  # Custom display web fonts
 │   └── resume.pdf              # Downloadable curriculum vitae
 └── scripts/
     └── make-images.py          # OpenCV GrabCut image segmentation pipeline
 ```
 
----
+<img src="public/divider.svg" width="100%" />
 
 ## 🚀 Getting Started
 
-### Prerequisites
-
-- **Node.js**: `v18.17+` or `v20+`
-- **npm** or **pnpm** / **yarn**
-
-### 1. Installation
-
-Clone the repository and install dependencies:
+### 1. Clone & Install
 
 ```bash
 git clone https://github.com/Anuragtiwari-agt/Portfolio.git
@@ -103,72 +116,67 @@ cd Portfolio
 npm install
 ```
 
-### 2. Run the Development Server
+### 2. Start Development Server
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to experience the site.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### 3. Production Build
+### 3. Production Build & Test
 
 ```bash
 npm run build
 npm run start
 ```
 
----
+<img src="public/divider.svg" width="100%" />
 
-## ⚙️ Customization & Updating Content
+## ⚙️ Customization
 
-### Changing Copy, Skills, or Experience
+<details>
+<summary><b>Updating Content & Copy (Click to expand)</b></summary>
+<br />
+All portfolio information is centralized in <b><a href="lib/data.ts">lib/data.ts</a></b>:
 
-All profile information is consolidated in **[`lib/data.ts`](lib/data.ts)**:
-
-- **`PROFILE`**: Name, email, phone, location, role summary, and résumé path.
+- **`PROFILE`**: Name, email, phone, location, role summary, and links.
 - **`EXPERIENCE_SEASONS`**: Work history, company names, dates, descriptions, and stills.
 - **`EDUCATION_SEASONS`**: Educational degrees, institutions, CGPA/percentages, and years.
 - **`SKILL_GENRES` & `TOP10`**: Categorized technical skills, tools, and platforms.
 - **`EPISODES`**: Featured project highlights, repositories, and technical tags.
 - **`AWARDS` & `CERTS`**: Industry certifications (CAP, CNSP) and rankings.
+</details>
 
-### Swapping Character Portraits
+<details>
+<summary><b>Automated Portrait Generation Pipeline (Click to expand)</b></summary>
+<br />
+To update character portraits:
 
-1. Place your raw portrait photograph in `public/photos/` (recommended aspect ratio ~3:5).
+1. Drop a portrait photo into `public/photos/` (~3:5 aspect ratio).
 2. Run the automated GrabCut script:
    ```bash
    pip install pillow numpy opencv-python-headless
    python scripts/make-images.py
    ```
-3. The script extracts the subject, balances contrast, applies Netflix red toning, and exports optimized transparent WebP cutouts (`stage-hero.webp` and `stage-about.webp`).
+3. The script extracts the subject with seeded GrabCut, balances contrast, applies Netflix-red toning, and exports optimized transparent WebP cutouts.
+</details>
 
----
+<img src="public/divider.svg" width="100%" />
 
-## 🌐 Deployment to Vercel
+## 👨‍💻 Author & Connect
 
-The portfolio is fully optimized for one-click deployment on [Vercel](https://vercel.com):
+<p align="center">
+  <b>Anurag Tiwari</b><br />
+  <i>Software Engineer · Cyber Security Specialist</i>
+</p>
 
-1. Push your repository to GitHub:
-   ```bash
-   git push origin main
-   ```
-2. Log into **Vercel** and select **Import Project** → choose your `Portfolio` repository.
-3. Next.js 14 will be detected automatically. Click **Deploy**.
-4. *(Optional)* A custom deploy webhook is pre-configured in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) that skips cleanly when not in use and triggers if `VERCEL_DEPLOY_HOOK` is supplied.
+<p align="center">
+  <a href="https://github.com/Anuragtiwari-agt"><img src="https://img.shields.io/badge/GitHub-Anuragtiwari--agt-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/anurag-tiwari-99064324b"><img src="https://img.shields.io/badge/LinkedIn-Anurag_Tiwari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tiwarianurag48048@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-E50914?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
-
-## 👨‍💻 Author
-
-**Anurag Tiwari**  
-*Software Engineer · Cyber Security Specialist*  
-- **Email**: [tiwarianurag48048@gmail.com](mailto:tiwarianurag48048@gmail.com)  
-- **GitHub**: [@Anuragtiwari-agt](https://github.com/Anuragtiwari-agt)  
-- **Location**: Jharkhand / Pune, India
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
+<p align="center">
+  <sub>Released under the <a href="LICENSE">MIT License</a>. Built with Next.js, Framer Motion, Lenis, and WebGL.</sub>
+</p>
