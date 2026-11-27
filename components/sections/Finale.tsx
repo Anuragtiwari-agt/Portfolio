@@ -8,7 +8,7 @@ import { scrollToId } from '@/components/ui/SmoothScroll';
 const CONTACT = [
   { label: 'Email', value: PROFILE.email, href: `mailto:${PROFILE.email}` },
   { label: 'Phone', value: PROFILE.phone, href: `tel:${PROFILE.phone.replace(/\s+/g, '')}` },
-  { label: 'GitHub', value: 'anuragtiwari48048-cmd', href: PROFILE.github },
+  { label: 'GitHub', value: 'Anuragtiwari-agt', href: PROFILE.github },
   { label: 'LinkedIn', value: 'anurag-tiwari-99064324b', href: PROFILE.linkedin },
   { label: 'Location', value: PROFILE.location, href: undefined as string | undefined },
 ];

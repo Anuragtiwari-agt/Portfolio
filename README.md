@@ -98,7 +98,7 @@ anime-portfolio/
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/anuragtiwari48048-cmd/Portfolio.git
+git clone https://github.com/Anuragtiwari-agt/Portfolio.git
 cd Portfolio
 npm install
 ```
@@ -164,7 +164,7 @@ The portfolio is fully optimized for one-click deployment on [Vercel](https://ve
 **Anurag Tiwari**  
 *Software Engineer · Cyber Security Specialist*  
 - **Email**: [tiwarianurag48048@gmail.com](mailto:tiwarianurag48048@gmail.com)  
-- **GitHub**: [@anuragtiwari48048-cmd](https://github.com/anuragtiwari48048-cmd)  
+- **GitHub**: [@Anuragtiwari-agt](https://github.com/Anuragtiwari-agt)  
 - **Location**: Jharkhand / Pune, India
 
 ---
